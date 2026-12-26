@@ -2,13 +2,13 @@
 
 ### DRDO Internship – Phase 1 | Satellite Streak Detection
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python)" />
-&#x20; \<img src="[https://img.shields.io/badge/OpenCV-Image%20Processing-green?logo=opencv](https://img.shields.io/badge/OpenCV-Image%20Processing-green?logo=opencv)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-Computing-013243?logo=numpy](https://img.shields.io/badge/NumPy-Computing-013243?logo=numpy)" />
-&#x20; \<img src="[https://img.shields.io/badge/GUI-Tkinter-orange](https://img.shields.io/badge/GUI-Tkinter-orange)" />
-&#x20; \<img src="[https://img.shields.io/badge/Project-DRDO%20Internship-red](https://img.shields.io/badge/Project-DRDO%20Internship-red)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" />
+  <img src="https://img.shields.io/badge/OpenCV-Image%20Processing-green?logo=opencv" />
+  <img src="https://img.shields.io/badge/NumPy-Computing-013243?logo=numpy" />
+  <img src="https://img.shields.io/badge/GUI-Tkinter-orange" />
+  <img src="https://img.shields.io/badge/Project-DRDO%20Internship-red" />
+</p>
 
 ---
 
