@@ -243,5 +243,8 @@ Graphic Era Hill University, Dehradun
 **Focus:** Satellite Streak Detection using Image Processing
 
 ---
-
-\<p align="center">   \<b>Developed as part of my DRDO Internship Project.\</b>   \<br>   Exploring Computer Vision for Satellite Image Analysis. 🛰️ \</p>
+<p align="center">
+  <b>Developed as part of my DRDO Internship Project.</b>
+  <br>
+  Exploring Computer Vision for Satellite Image Analysis. 🛰️
+</p>
